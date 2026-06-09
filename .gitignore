@@ -1,0 +1,18 @@
+﻿# Ignorer l'environnement virtuel
+.venv/
+venv/
+ENV/
+
+# Ignorer les configurations et secrets (CRITIQUE)
+.env
+
+# Ignorer les bases de données locales
+*.db
+*.sqlite3
+
+# Ignorer les logs
+*.log
+
+# Ignorer les fichiers temporaires Python
+**/__pycache__/
+*.pyc
